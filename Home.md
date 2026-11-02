@@ -6,3 +6,4 @@ Welcome to the scivianna wiki!
 <img width="1236" height="952" alt="multi_2d" src="https://github.com/user-attachments/assets/eb046d71-2ab0-48fa-93a8-09657baf9edc" />
 <img width="1570" height="958" alt="coupling" src="https://github.com/user-attachments/assets/3095596e-78e6-4836-91a7-f135ddedd874" />
 <img width="1919" height="1044" alt="extension" src="https://github.com/user-attachments/assets/54fb68ea-c140-46d1-afc5-ca703d2274d6" />
+<img width="1400" height="750" alt="graph" src="https://github.com/user-attachments/assets/777cf1d9-ba76-40c7-8cc4-626c303c3ef6" />
